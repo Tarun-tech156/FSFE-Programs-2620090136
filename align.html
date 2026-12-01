@@ -1,0 +1,13 @@
+<body>
+    <script>
+    let username=prompt("Enter your name");
+    const student={
+        name:username,
+        greeting:function(){
+            return "<br> (In Functional) My name is "+ this.name;/*after execution replace username with name and see the diff*/
+        }
+    };
+    document.write("<br><br>Name is : "+student.name);
+    document.write(student.greeting());
+    </script>
+</body>

@@ -1,0 +1,19 @@
+<!-- Arrow function (()=>{}) example -->
+ <body>
+    <script>
+        function add(a,b){
+            var c=a+b;
+            return c;
+        }
+        let p=Number(prompt("Enter first number:"));
+        let q=Number(prompt("Enter second number:"));
+        document.write("Normal function sum of "+p+" and "+q+" are : "+add(p,q)+"<br><br>");
+
+        const add1 = p,q => p + q;// Arrow function with two perameters
+        document.write("Arrow function sum of "+p+" and "+q+" are : "+add1(p,q)) + "<br><br>";
+
+        const add2 = p => p + 10; // Arrow function with one parameter
+        document.write("Arrow function without parameters "add2()+"<br><br>");
+
+        const add3 = () => 10 + 20; // Arrow function without parameters
+        document.write("Arrow function with one parameter value "+p+" value ",add(p));
